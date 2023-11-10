@@ -110,34 +110,44 @@ Which of the artifacts saves the full path of the executed programs?
 
 What is the serial number of the device from the manufacturer 'Kingston'?
 
-``
+`1C6f654E59A3B0C179D366AE&0`
 
 What is the name of this device?
 
-``
+`Kingston Data Traveler 2.0 USB Device`
 
 What is the friendly name of the device from the manufacturer 'Kingston'?
 
-``
+`USB`
+
 
 # Task 10  Hands-on Challenge
 
 
 How many user created accounts are present on the system? 
 
-``
+`3`
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/f0a3155d-033c-43fc-800a-64a2559be937)
+
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/7d8a3ecc-9f9a-4027-8c97-33f60d4c9bde)
+
 
 What is the username of the account that has never been logged in?
 
-``
+`thm-user2`
+
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/61754be7-a15c-4f4d-b606-8bb940cb014b)
 
 What's the password hint for the user THM-4n6?
 
-``
+`count`
+
+
 
 When was the file 'Changelog.txt' accessed?
 
 ``
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/8aa2d882-761f-4b20-940d-b3c569e06ffa)
 
 What is the complete path from where the python 3.8.2 installer was run? 
 
