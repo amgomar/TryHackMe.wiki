@@ -105,12 +105,49 @@ Which of the artifacts saves the full path of the executed programs?
 
 
 
+# Task 9  External Devices/USB device forensics
 
 
+What is the serial number of the device from the manufacturer 'Kingston'?
+
+``
+
+What is the name of this device?
+
+``
+
+What is the friendly name of the device from the manufacturer 'Kingston'?
+
+``
+
+# Task 10  Hands-on Challenge
 
 
+How many user created accounts are present on the system? 
 
+``
 
+What is the username of the account that has never been logged in?
+
+``
+
+What's the password hint for the user THM-4n6?
+
+``
+
+When was the file 'Changelog.txt' accessed?
+
+``
+
+What is the complete path from where the python 3.8.2 installer was run? 
+
+``
+
+When was the USB device with the friendly name 'USB' last connected?
+
+``
+
+# Task 11  Conclusion
 
 
 
