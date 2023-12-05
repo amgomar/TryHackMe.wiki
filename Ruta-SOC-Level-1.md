@@ -33,18 +33,12 @@ Tasks:
 4. Estándares y Marcos de CTI
 5. Análisis práctico
 
-
-***
-
-
-
-
-
-
+=========================================================================================================
 
 
 
 1. Introducción
+__________________________________________________________________________________________________
 
 CTI → cyber threat intelligence 
 
@@ -54,14 +48,17 @@ Esta sala le presentará la inteligencia sobre amenazas cibernéticas ( CTI ) 
 
 Objetivos de aprendizaje
 
-• Los conceptos básicos de CTI y sus diversas clasificaciones.
+* Los conceptos básicos de CTI y sus diversas clasificaciones.
+* El ciclo de vida seguido para implementar y utilizar inteligencia durante las investigaciones de amenazas.
+* Marcos y estándares utilizados en la distribución de inteligencia.
 
-• El ciclo de vida seguido para implementar y utilizar inteligencia durante las investigaciones de amenazas.
-• Marcos y estándares utilizados en la distribución de inteligencia.
+==================================================================================================================
+
+
 
 
 2. CTI Inteligencia sobre amenazas ciberneticas
-
+__________________________________________________________________________________________________
 
 
 La inteligencia sobre amenazas cibernéticas ( CTI ) se puede definir como conocimiento basado en evidencia sobre los adversarios, incluidos sus indicadores, tácticas, motivaciones y consejos prácticos contra ellos. Estos se pueden utilizar para proteger activos críticos e informar a los equipos de seguridad cibernética y las decisiones comerciales de gestión.
@@ -76,31 +73,31 @@ CTI  =  Datos + información + inteligencia
 
 El objetivo principal de CTI es comprender la relación entre su entorno operativo y su adversario y cómo defender su entorno contra cualquier ataque. Buscaría este objetivo desarrollando su contexto de amenaza cibernética intentando responder las siguientes preguntas:
 
-• ¿Quién te ataca?
-• ¿Cuáles son sus motivaciones?
-• ¿Cuáles son sus capacidades?
-• ¿A qué artefactos e indicadores de compromiso (IOC) debería prestar atención?
+* • ¿Quién te ataca?
+* • ¿Cuáles son sus motivaciones?
+* • ¿Cuáles son sus capacidades?
+* • ¿A qué artefactos e indicadores de compromiso (IOC) debería prestar atención?
 
 Con estas preguntas, la inteligencia sobre amenazas se recopilaría de diferentes fuentes de información en las siguientes categorías:  (  Interno + Comunidad + Externo )
 
 ◇ Interno:
 
-▪ Eventos de seguridad corporativa, como evaluaciones de vulnerabilidades e informes de respuesta a incidentes.
-▪ Informes de formación en sensibilización cibernética.
-▪ Registros y eventos del sistema.
+   * Eventos de seguridad corporativa, como evaluaciones de vulnerabilidades e informes de respuesta a incidentes.
+   * Informes de formación en sensibilización cibernética.
+   * Registros y eventos del sistema.
 
 
 ◇ Comunidad:
 
-▪ Abrir foros web.
-▪ Comunidades de la web oscura para ciberdelincuentes.
+   * Abrir foros web.
+   * Comunidades de la web oscura para ciberdelincuentes.
 
 
 ◇ Externo
 
-▪ Fuentes de información sobre amenazas (comercial y de código abierto)
-▪ Mercados en línea.
-▪ Las fuentes públicas incluyen datos gubernamentales, publicaciones, redes sociales y evaluaciones financieras e industriales.
+   * Fuentes de información sobre amenazas (comercial y de código abierto)
+   * Mercados en línea.
+   * Las fuentes públicas incluyen datos gubernamentales, publicaciones, redes sociales y evaluaciones financieras e industriales.
 
 
 Clasificaciones de inteligencia de amenazas
@@ -108,31 +105,31 @@ Clasificaciones de inteligencia de amenazas
 
 Threat Intel está orientado a comprender la relación entre su entorno operativo y su adversario. Teniendo esto en cuenta, podemos dividir la información sobre amenazas en las siguientes clasificaciones: 
 
-• Información estratégica:  información de alto nivel que analiza el panorama de amenazas de la organización y traza las áreas de riesgo en función de tendencias, patrones y amenazas emergentes que pueden afectar las decisiones comerciales.
+   * Información estratégica:  información de alto nivel que analiza el panorama de amenazas de la organización y traza las áreas de riesgo en función de tendencias, patrones y amenazas emergentes que pueden afectar las decisiones comerciales.
 
-• Información técnica:  investiga pruebas y artefactos de ataque utilizados por un adversario. Los equipos de respuesta a incidentes pueden utilizar esta información para crear una superficie de ataque básica para analizar y desarrollar mecanismos de defensa.
+   * Información técnica:  investiga pruebas y artefactos de ataque utilizados por un adversario. Los equipos de respuesta a incidentes pueden utilizar esta información para crear una superficie de ataque básica para analizar y desarrollar mecanismos de defensa.
 
-• Inteligencia táctica:  evalúa las tácticas, técnicas y procedimientos (TTP) de los adversarios. Esta información puede fortalecer los controles de seguridad y abordar las vulnerabilidades mediante investigaciones en tiempo real.
+   * Inteligencia táctica:  evalúa las tácticas, técnicas y procedimientos (TTP) de los adversarios. Esta información puede fortalecer los controles de seguridad y abordar las vulnerabilidades mediante investigaciones en tiempo real.
 
-• Información operativa:  investiga los motivos específicos de un adversario y su intención de realizar un ataque. Los equipos de seguridad pueden utilizar esta información para comprender los activos críticos disponibles en la organización (personas, procesos y tecnologías) que pueden ser atacados.
+   * Información operativa:  investiga los motivos específicos de un adversario y su intención de realizar un ataque. Los equipos de seguridad pueden utilizar esta información para comprender los activos críticos disponibles en la organización (personas, procesos y tecnologías) que pueden ser atacados.
 
 
 Questions
 
 1.  What does CTI stand for?  
 
-→ Cyber threat intelligence 
+                  → Cyber threat intelligence 
 
 2- IP addresses, Hashes and other threat artefacts would be found under which Threat Intelligence classification?   
 
-→ Technical Intel
+                  → Technical Intel
 
-
+===========================================================================================================
 
 
 
 3. Ciclo de vida de CTI
-
+_____________________________________________________________________________________________________________
 
 La información sobre amenazas se obtiene a partir de un proceso de agitación de datos que transforma los datos sin procesar en información contextualizada y orientada a la acción orientada a clasificar incidentes de seguridad. 
 
@@ -142,6 +139,7 @@ Collection - Processing -Analysis - Dissemination - Feedback
 
 
    
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/24498b53-2cb7-47af-a251-2222da1d8955)
 
 
 1. Planificación y Dirección   |  Direction
@@ -193,10 +191,10 @@ Questions
 2- During which phase do security analysts get the chance to define the questions to investigate incidents?
 
                   → Colection
+=========================================================================================
 
-
-5. Estándares y Marcos de CTI
-
+4. Estándares y Marcos de CTI
+____________________________________________________________________________________________________
 
 Los estándares y marcos proporcionan estructuras para racionalizar la distribución y el uso de información sobre amenazas en todas las industrias. También permiten una terminología común, lo que ayuda en la colaboración y la comunicación. Aquí, analizamos brevemente algunos estándares y marcos esenciales que se usan comúnmente.
 
@@ -231,18 +229,20 @@ La expresión estructurada de información sobre amenazas (STIX)  es un lengua
 
 Desarrollada por Lockheed Martin, Cyber ​​Kill Chain divide las acciones del adversario en pasos. Este desglose ayuda a los analistas y defensores a identificar qué actividades específicas de la etapa ocurrieron al investigar un ataque. Las fases definidas se muestran en la imagen siguiente.
 
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/13ee0824-8d9e-4651-9b1e-79c8f3b8019e)
 
 
+![image](https://github.com/amgomar/TryHackMe/assets/108897474/65e71e5b-1922-475a-b3a7-91b88837488c)
 
 
 
 7. The diamont Model
 
 El modelo de diamante analiza el análisis de intrusiones y el seguimiento de los grupos de ataque a lo largo del tiempo. Se centra en cuatro áreas clave, cada una de las cuales representa un punto diferente del diamante. Estos son:
-• Adversario:  aquí la atención se centra en el actor de la amenaza detrás de un ataque y permite a los analistas identificar el motivo detrás del ataque.
-• Víctima: El extremo opuesto del adversario mira a un individuo, grupo u organización afectada por un ataque.
-• Infraestructura:  el foco principal son las herramientas, los sistemas y el software de los adversarios para llevar a cabo su ataque. Además, los sistemas de la víctima serían cruciales para proporcionar información sobre el compromiso.
-• Capacidades: El foco aquí está en el enfoque del adversario para alcanzar su objetivo. Esto analiza los medios de explotación y los TTP implementados a lo largo de la línea de tiempo del ataque.
+   * Adversario:  aquí la atención se centra en el actor de la amenaza detrás de un ataque y permite a los analistas identificar el motivo detrás del ataque.
+   * Víctima: El extremo opuesto del adversario mira a un individuo, grupo u organización afectada por un ataque.
+   * Infraestructura:  el foco principal son las herramientas, los sistemas y el software de los adversarios para llevar a cabo su ataque. Además, los sistemas de la víctima serían cruciales para proporcionar información sobre el compromiso.
+   * Capacidades: El foco aquí está en el enfoque del adversario para alcanzar su objetivo. Esto analiza los medios de explotación y los TTP implementados a lo largo de la línea de tiempo del ataque.
 
 Un ejemplo del modelo de diamante en juego implicaría que un adversario se dirigiera a una víctima mediante ataques de phishing para obtener información confidencial y comprometer su sistema, como se muestra en el diagrama. Como analista de inteligencia de amenazas, el modelo le permite girar a lo largo de sus propiedades para producir una imagen completa de un ataque y correlacionar indicadores.
 
@@ -252,16 +252,18 @@ Questions
 
 1- What sharing models are supported by TAXII?
 
-→ Collection and Channel
+                  → Collection and Channel
 
 2.  When an adversary has obtained access to a network and is extracting data, what phase of the kill chain are they on?
 
-→ Actions on objectives
+                  → Actions on objectives
+
+=========================================================================================================================
 
 
 
-
-7. Análisis práctico
+5. Análisis práctico
+________________________________________________________________________________________________________________________
 
 Como parte de la fase de difusión del ciclo de vida, CTI también se distribuye a organizaciones utilizando informes de amenazas publicados. Estos informes provienen de empresas de tecnología y seguridad que investigan vectores de amenazas emergentes y utilizados activamente. Son valiosos para consolidar la información presentada a todas las partes interesadas adecuadas. Algunos informes de amenazas notables provienen de Mandiant ,  Recorded Future  y  AT&TCybersecurity .
 
@@ -276,17 +278,17 @@ Questions
 ¿Cuál fue la dirección de correo electrónico de origen?
 
 
-→ vipivillain@badbank.com
+                  → vipivillain@badbank.com
 
 
 ¿Cuál era el nombre del archivo descargado?
 
 
 
-→ flbpfuh.exe
+                  → flbpfuh.exe
 
 
 Después de crear el perfil de amenaza, ¿qué mensaje recibe?
 
 
-→ THM{NOW_I_CAN_CTI}
+                  → THM{NOW_I_CAN_CTI}
